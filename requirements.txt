@@ -1,0 +1,19 @@
+# Default install (macOS / Metal, and CPU-only machines):
+#   pip install -r requirements.txt
+# For NVIDIA GPU (CUDA) installs use requirements-cuda.txt instead.
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+requests
+dotenv
+pymupdf
+chromadb
+sentence-transformers
+llama-index
+llama-index-vector-stores-chroma
+llama-index-embeddings-huggingface
+torch>=2.0
+transformers>=4.36
+
+# CPU/Metal wheel by default; NVIDIA builds live in requirements-cuda.txt.
+llama-cpp-python

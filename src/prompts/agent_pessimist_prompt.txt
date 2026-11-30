@@ -1,0 +1,8 @@
+{refs}
+
+Clinical vignette:
+```
+{vignette}
+```
+
+Base your analysis on the references above — they are the primary evidence. Cite [doc_name.pdf] markers to support your reasoning. End with a short recommendation paragraph.

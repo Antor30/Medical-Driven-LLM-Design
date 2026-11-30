@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+.venv/
+
+# IOS
+.DS_Store
+
+# Data
+storage/
+models/
+out/
+data/
+
+# Environment variables
+.env
+
+# Documentation
+docs/build/

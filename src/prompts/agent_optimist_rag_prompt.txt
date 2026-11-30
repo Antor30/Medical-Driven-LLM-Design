@@ -1,0 +1,8 @@
+{refs}
+
+Clinical vignette:
+```
+{vignette}
+```
+
+Base your analysis on the references above — they are the primary evidence. For each clinical statement, cite the exact source using [doc_name.pdf] (page N). End with a short recommendation paragraph that references your supporting documents.

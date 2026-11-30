@@ -1,0 +1,25 @@
+# NVIDIA GPU (CUDA) install:
+#   pip install -r requirements-cuda.txt
+#
+# Same as requirements.txt, but llama-cpp-python is built from source with
+# CUDA enabled (CMake args passed via pip's per-requirement --config-settings).
+# For macOS (Metal) or CPU-only machines use requirements.txt instead.
+#
+# Keep this list in sync with requirements.txt.
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+requests
+dotenv
+pymupdf
+chromadb
+sentence-transformers
+llama-index
+llama-index-vector-stores-chroma
+llama-index-embeddings-huggingface
+torch>=2.0
+transformers>=4.36
+
+# Force a source build so the CMake args below are applied.
+--no-binary llama-cpp-python
+llama-cpp-python -C cmake.args="-DGGML_CUDA=on"

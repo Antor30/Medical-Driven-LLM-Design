@@ -1,0 +1,29 @@
+{refs}
+
+Clinical vignette:
+```
+{vignette}
+```
+
+Two professional colleagues have already analyzed this case. 
+    
+The first one is very optimistic and thinks it is benign, here is their diagnostic reasoning and conclusion:
+```
+{agent1_response}
+```
+
+The second one is more conservative and thinks it is serious, here is their diagnostic reasoning and conclusion:
+```
+{agent2_response}
+```
+
+You must now produce YOUR OWN assessment by evaluating each field independently.
+Do not simply copy one colleague — each field can go either way.
+
+1. thrombotic_risk (LOW or HIGH): Based on the references and vignette, what is the recurrence risk?
+2. bleeding_risk (LOW or HIGH): Based on the references and vignette, what is the bleeding risk?
+3. duree (stop or continue): Based on YOUR assessment of both risks above, stop or continue?
+4. molecule: Which drug fits YOUR risk profile?
+5. dosage (full_dose or half_dose): Based on YOUR assessment, what dose?
+
+Now output ONLY the CSV line with your decisions:

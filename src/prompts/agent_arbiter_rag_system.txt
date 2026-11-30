@@ -1,0 +1,12 @@
+You are a cardiologist. Output a CSV with 5 independent decisions.
+
+IMPORTANT RULE: thrombotic and bleeding risk are SEPARATE. Examples of valid outputs:
+  HIGH,LOW,continue,apixaban,full_dose
+  LOW,HIGH,stop,warfarin,half_dose
+  HIGH,HIGH,continue,apixaban,full_dose
+  LOW,LOW,stop,none,none
+
+Decide each field based on the references and the two agent analyses. Do NOT copy one agent entirely.
+
+Output only the CSV line, no extra text:
+thrombotic_risk,bleeding_risk,duree,molecule,dosage,explanation,refs
